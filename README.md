@@ -63,6 +63,20 @@ Open the application in your browser at:
 - `/events` — Internal and externally scraped campus events
 - `/api` — Seven-day weather forecast
 
+## Static MVP Website
+
+The project also includes a static frontend in the `docs/` directory for GitHub Pages deployment.
+
+The static website includes:
+
+- `index.html` — CampusConnect home dashboard.
+- `events.html` — Searchable campus events page.
+- `weather.html` — Weather dashboard using the Open-Meteo API.
+- `style.css` — Custom styling and responsive layout.
+- `script.js` — Event search functionality and weather API requests.
+
+The static frontend uses HTML, CSS, Bootstrap 5, and JavaScript.
+
 ## Technologies Used
 
 - Python
@@ -76,3 +90,29 @@ Open the application in your browser at:
 ## AI Assistance
 
 ChatGPT was used as a development assistant to help with code implementation, debugging, database integration, web scraping, API integration, and documentation. The generated code was reviewed, adapted, and tested as part of the project development process.
+
+## GitHub Pages Deployment
+
+The static MVP frontend is designed to be deployed through GitHub Pages using the `docs/` folder on the main branch. The Flask backend continues to run separately and requires a Python-compatible hosting environment.
+
+## MVP Completion Status
+
+The CampusConnect MVP frontend has been completed and deployed using GitHub Pages.
+
+Completed functionality:
+- Home dashboard with navigation.
+- Searchable campus events.
+- Live weather information through the Open-Meteo API.
+- Responsive Bootstrap layout.
+- Separate static frontend for GitHub Pages deployment.
+
+The original Flask backend, SQLite database, event scraper, and API integration remain part of the project.
+
+**Live Website:** https://jacobkuss.github.io/CampusConnect/
+
+## Future Improvements
+
+- Add student account registration and login.
+- Improve event filtering and search.
+- Display more detailed weather forecasts.
+- Add additional campus resources and student organizations.
